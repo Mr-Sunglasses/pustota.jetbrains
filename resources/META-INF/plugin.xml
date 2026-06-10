@@ -1,0 +1,16 @@
+<idea-plugin>
+  <id>com.sobolevn.pustota</id>
+  <name>pustota</name>
+  <vendor email="mail@sobolevn.me" url="https://github.com/pustota-theme/pustota">sobolevn</vendor>
+
+  <description><![CDATA[
+    Minimalistic VSCode theme ported to IntelliJ IDEA.
+    Highlights only the essential parts of your code.
+  ]]></description>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.sobolevn.pustota" path="/theme/pustota.theme.json"/>
+  </extensions>
+</idea-plugin>

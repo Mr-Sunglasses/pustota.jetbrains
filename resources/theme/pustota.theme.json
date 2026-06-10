@@ -1,0 +1,48 @@
+{
+  "name": "pustota",
+  "author": "sobolevn",
+  "dark": true,
+  "editorScheme": "/theme/pustota.xml",
+  "colors": {
+    "pustota.background": "#0A0E14",
+    "pustota.foreground": "#B3B1AD",
+    "pustota.accent": "#E6B450",
+    "pustota.selection": "#273747",
+    "pustota.comment": "#626A73",
+    "pustota.string": "#C2D94C",
+    "pustota.keyword": "#FF8F40",
+    "pustota.function": "#FFB454",
+    "pustota.type": "#59C2FF",
+    "pustota.grey": "#4D5566"
+  },
+  "ui": {
+    "*": {
+      "background": "pustota.background",
+      "foreground": "pustota.foreground",
+      "selectionBackground": "pustota.selection",
+      "selectionForeground": "pustota.accent",
+      "focusColor": "pustota.background"
+    },
+    "Editor.background": "pustota.background",
+    "Editor.foreground": "pustota.foreground",
+    "EditorTabs.background": "pustota.background",
+    "EditorTabs.activeBackground": "pustota.background",
+    "EditorTabs.inactiveBackground": "pustota.background",
+    "EditorTabs.underlineColor": "pustota.accent",
+    "ToolWindow.background": "pustota.background",
+    "SidePanel.background": "pustota.background",
+    "Tree.background": "pustota.background",
+    "Tree.foreground": "pustota.foreground",
+    "Tree.selectionBackground": "pustota.selection",
+    "List.background": "pustota.background",
+    "List.foreground": "pustota.foreground",
+    "List.selectionBackground": "pustota.selection",
+    "Button.background": "pustota.accent",
+    "Button.foreground": "pustota.background",
+    "Button.focusedBorderColor": "pustota.accent",
+    "StatusBar.background": "pustota.background",
+    "StatusBar.foreground": "pustota.grey",
+    "TitleBar.background": "pustota.background",
+    "TitleBar.foreground": "pustota.foreground"
+  }
+}
